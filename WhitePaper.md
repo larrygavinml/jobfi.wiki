@@ -112,7 +112,7 @@ Annual inflation rate 5%
 ## Initial Total Distribution Ratio
 **Teams and Foundations 30%**
 
-**Investors (VC, ICO, crowdfunding, etc.) 40%**
+**Investors (VC, ICO, crowdfunding, etc.) 20%**
 
 **System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
 
