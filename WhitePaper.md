@@ -61,12 +61,12 @@ Singapore, Hongkong, Dubai, Frankfurt
 **Builder&Creator Mix becomes DAO co-builder and creator creator at the same time**
 
 ## Basic components:
-DID
-Encrypted wallet
-Credential
-On-Chain CV
-Smart contract
-SBT NFT
+* DID
+* Encrypted wallet
+* Credential
+* On-Chain CV
+* Smart contract
+* SBT NFT
 
 
 ## Basic structure:
