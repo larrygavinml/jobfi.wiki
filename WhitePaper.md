@@ -112,24 +112,25 @@ Annual inflation rate 5%
 ## Initial Total Distribution Ratio
 **Teams and Foundations 30%**
 
-**Investors (VC, ICO, crowdfunding, etc.) 20%**
+**Investors (VC, ICO, crowdfunding, etc.) 40%**
 
-**System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
+**System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%
 
-**Newly issued token1 distribution ratio due to inflation Teams and Foundations 20%**
+### # Newly issued token1 distribution ratio due to inflation 
+**Teams and Foundations 20%**
 
 **System incentives 80%**
 
 ## Dividend plan
 1. The project team spends 20% of the semi-annual net profit on repurchasing Token1 every six months;
-2. The project team takes out 20% of the annual net profit every year and directly distributes the profit according to the token1 holding ratio, and the net profit is cashed in token2.
+2. The project team takes out 20% of the annual net profit every year and directly distributes the profit according to the token1 holding ratio, and the net profit is cashed in Stablecoin.
 
 ## Token Holder Incentive Policy
 
 For those who hold Token1, the service fee rate in the web3 application is lower:
-Holders of Token1 will have a lower service fee rate when exchanging Token2:
-Holders of Token2 can purchase a variety of value-added services: training courses, etc.
-Those who hold Token1 and Token3 will enjoy the corresponding proportion of dividends
+Holders of Token1 will have a lower service fee rate when exchanging Stablecoin:
+Holders of Token1 can purchase a variety of value-added services: training courses, etc.
+Those who hold Token1 will enjoy the corresponding proportion of dividends
 
 In-App System Consumption and Incentives
 Reward principle: Get rewarded for doing things that benefit the in-app ecology.
