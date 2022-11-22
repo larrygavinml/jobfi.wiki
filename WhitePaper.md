@@ -22,9 +22,9 @@ The data on the chain is transparent, and DID breaks the barriers of centralized
 We divide the cooperative relationship between people into three parts: temporal relationship, spatial relationship and organizational relationship. Time relationship refers to whether the cooperation between people is at the same time or at different times; spatial relationship refers to whether the cooperation between people is carried out in the same space or in different scenes; organizational relationship refers to the relationship between people In what kind of organizational form or task allocation structure is the cooperation carried out.
 
 In this regard, we can disassemble the "person" in cooperation into "person" at the point of time and space.
--The organizational structure in the past: the time point and space point of "people" are highly coincident, and they are in a stable triangular organizational structure. It is manifested in the traditional company system and the relationship between superiors and subordinates.
-- Pseudo-DAO: The time point and space point of "people" are discrete, constrained and related by a strong center, and have no stable organizational structure. It is a part-time project, which is coordinated by the founder or person in charge of the strong center. The participants in the project have no affiliation and no direct business transfer.
--DAO: The time point and space point of "people" are discrete, and people are in a dynamic structure that uses DID, blockchain, smart contracts, and consensus.
+* The organizational structure in the past: the time point and space point of "people" are highly coincident, and they are in a stable triangular organizational structure. It is manifested in the traditional company system and the relationship between superiors and subordinates.
+* Pseudo-DAO: The time point and space point of "people" are discrete, constrained and related by a strong center, and have no stable organizational structure. It is a part-time project, which is coordinated by the founder or person in charge of the strong center. The participants in the project have no affiliation and no direct business transfer.
+* DAO: The time point and space point of "people" are discrete, and people are in a dynamic structure that uses DID, blockchain, smart contracts, and consensus.
 
 ## Token reshapes the incentive system in cooperation
 
@@ -32,8 +32,8 @@ Token can tokenize various elements in the organization (such as people, organiz
 The emergence of Token enables incentives to be quantified from an economic point of view, and makes the circulation of incentives possible. People can exchange incentives in real time and respond to incentives more quickly.
 
 # JobFi
-Positioning: a new type of talent and intelligence market
-one new human & intellectual resources marketplace
+Positioning: 
+**one new human & intellectual resources marketplace**
 
 ## Value points:
 1. Protect the identity information of applicants
@@ -54,12 +54,12 @@ Singapore, Hongkong, Dubai, Frankfurt
 
 
 ## Changes in talent status:
-**No employees and companies, but builders and creators**
-**Builder and co-builder accepts the task through the JobFi platform and joins the DAO co-construction**
-**creators cooperate with other Creators through the JobFi platform, accept tasks through the platform, and form a creator economic DAO**
-**Builder&Creator become DAO co-builder and creator at the same time**
+* No employees and companies, but builders and creators
+* Builder and co-builder accepts the task through the JobFi platform and joins the DAO co-construction
+* creators cooperate with other Creators through the JobFi platform, accept tasks through the platform, and form a creator economic DAO
+* Builder&Creator become DAO co-builder and creator at the same time
 
-## Basic components:
+## Basic components on APP:
 * DID
 * Encrypted wallet
 * Credential
