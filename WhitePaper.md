@@ -109,16 +109,13 @@ Annual inflation rate 5%
 
 
 ###Initial Total Distribution Ratio
-**Teams and Foundations 30%**
-
-**Investors (VC, ICO, crowdfunding, etc.) 40%**
-
-**System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
+* **Teams and Foundations 30%**
+* **Investors (VC, ICO, crowdfunding, etc.) 40%**
+* **System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
 
 ###Newly issued token1 distribution ratio due to inflation 
-**Teams and Foundations 20%**
-
-**System incentives 80%**
+* **Teams and Foundations 20%**
+* **System incentives 80%**
 
 ## Dividend plan
 1. The project team spends 20% of the semi-annual net profit on repurchasing Token every six months;
@@ -206,15 +203,15 @@ Paying users 100,000
 ## 1. Release the white paper
 "Change: Restructuring the Marketplace for Talent and Intelligence"
 ## 2. Fundraising
-Issue Token for crowdfunding
-Issue Token for financing
-Exchange ICO
+* Issue Token for crowdfunding
+* Issue Token for financing
+* Exchange ICO
 ## 3. Registered companies in Germany and Singapore
 ## 4. Registration
 Professionals are invited to register by invitation, and registration invitations are given priority to crowdfunding supporters, token holders of cooperative projects, and supporters of representative projects.
 ## 5. Issue NFT
 5.1. Customize NFT based on business model
-Some functions and value-added services need to purchase NFT or exchange with Token2;
+Some functions and value-added services need to purchase NFT or exchange with Token;
 ## 6. Access to the metaverse virtual space
 Solving the sense of presence in telecommuting
 Virtual career Avatar or use time limit, can be sold as a value-added service
