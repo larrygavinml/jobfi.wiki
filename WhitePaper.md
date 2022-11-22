@@ -55,10 +55,9 @@ Singapore, Hongkong, Dubai, Frankfurt
 
 ## Changes in talent status:
 **No employees and companies, but builders and creators**
-
-**Builder The co-builder accepts the task through the JobFi platform and joins the DAO co-construction**
-**Creator creators cooperate with other Creators through the JobFi platform, accept tasks through the platform, and form a creator economic DAO**
-**Builder&Creator Mix becomes DAO co-builder and creator creator at the same time**
+**Builder and co-builder accepts the task through the JobFi platform and joins the DAO co-construction**
+**creators cooperate with other Creators through the JobFi platform, accept tasks through the platform, and form a creator economic DAO**
+**Builder&Creator become DAO co-builder and creator at the same time**
 
 ## Basic components:
 * DID
@@ -69,14 +68,14 @@ Singapore, Hongkong, Dubai, Frankfurt
 * SBT NFT
 
 
-## Basic structure:
+## Basic structure on APP:
 ### 1. Organization
 Type: Web3 entrepreneurial team, DAO, Project leaders
 Requirements: Recruitment, Task, Bounty
 ### 2. Professionals
 Type: Jobseeker, contributor, Builder
 Requirements: find tasks & Bounties
-### 3. Position
+### 3. Job Position
 3.1. Type: Job, task, Bounty, builder
 3.2.tags: part-time/full-time, remote/fixed office, salary payment type
 ### 4. Match
@@ -109,33 +108,34 @@ DAO member voting mechanism can be introduced, and members vote to decide whethe
 Annual inflation rate 5%
 
 
-## Initial Total Distribution Ratio
+###Initial Total Distribution Ratio
 **Teams and Foundations 30%**
 
 **Investors (VC, ICO, crowdfunding, etc.) 40%**
 
-**System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%
+**System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
 
-### # Newly issued token1 distribution ratio due to inflation 
+###Newly issued token1 distribution ratio due to inflation 
 **Teams and Foundations 20%**
 
 **System incentives 80%**
 
 ## Dividend plan
-1. The project team spends 20% of the semi-annual net profit on repurchasing Token1 every six months;
-2. The project team takes out 20% of the annual net profit every year and directly distributes the profit according to the token1 holding ratio, and the net profit is cashed in Stablecoin.
+1. The project team spends 20% of the semi-annual net profit on repurchasing Token every six months;
+2. The project team takes out 20% of the annual net profit every year and directly distributes the profit according to the token holding ratio, and the net profit is cashed in Stablecoin.
 
 ## Token Holder Incentive Policy
 
-For those who hold Token1, the service fee rate in the web3 application is lower:
-Holders of Token1 will have a lower service fee rate when exchanging Stablecoin:
-Holders of Token1 can purchase a variety of value-added services: training courses, etc.
-Those who hold Token1 will enjoy the corresponding proportion of dividends
+* For those who hold Token, the service fee rate in the web3 application is lower:
+* Holders of Token will have a lower service fee rate when exchanging Stablecoin:
+* Holders of Token can purchase a variety of value-added services: training courses, etc.
+* Those who hold Token will enjoy the corresponding proportion of dividends
 
-In-App System Consumption and Incentives
-Reward principle: Get rewarded for doing things that benefit the in-app ecology.
-Consumption principle: Tokens are consumed to meet the needs of individuals or organizations.
+## In-App System Consumption and Incentives
+* Reward principle: Get rewarded for doing things that benefit the in-app ecology.
+* Consumption principle: Tokens are consumed to meet the needs of individuals or organizations.
 
+### In-App System Consumption 
 **Modify resumes that exceed the quota**
 **Submit resumes that exceed the quota**
 **Entrust the platform system to deliver on your behalf**
@@ -157,6 +157,7 @@ Consumption principle: Tokens are consumed to meet the needs of individuals or o
 **function to be developed**
 **Hold Token2 to purchase value-added services, such as course training**
 
+### In-App System Incentives
 **Third Party Incentives:**
 **Help the project party release information**
 **Help talents publish information**
@@ -187,9 +188,6 @@ Consumption principle: Tokens are consumed to meet the needs of individuals or o
 **Create DAOs**
 **POW- the time and contract contribution of the platform to accept the task? The amount of DAO tasks completed?**
 **POD - DAO's development indicator, quantified and rewarded to DAO member tokens registered on the platform**
-**More about this source textSource text required for additional translation information**
-**Send feedback**
-**Side panels**
 
 # Expected data:
 ## 1. Expected income
