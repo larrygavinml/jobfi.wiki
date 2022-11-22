@@ -136,58 +136,58 @@ Annual inflation rate 5%
 * Consumption principle: Tokens are consumed to meet the needs of individuals or organizations.
 
 ### In-App System Consumption 
-**Modify resumes that exceed the quota**
-**Submit resumes that exceed the quota**
-**Entrust the platform system to deliver on your behalf**
-**Entrust a third party to polish your resume**
-**Commission a third party to recommend jobs**
-**The entrusted platform pushes it to the interviewer (DTBoss)**
+* Modify resumes that exceed the quota
+* Submit resumes that exceed the quota
+* Entrust the platform system to deliver on your behalf
+* Entrust a third party to polish your resume
+* Commission a third party to recommend jobs
+* The entrusted platform pushes it to the interviewer (DTBoss)
 
-**Post jobs that exceed quota**
-**Browse the information of applicants who exceed the limit**
-**Entrust the platform system to receive it on its behalf**
-**Entrust a third party to provide training**
-**Entrust a third party to collect a fixed number of resumes for specific positions**
-**The entrusted platform pushes to the target candidate (DTTalent)**
+* Post jobs that exceed quota
+* Browse the information of applicants who exceed the limit
+* Entrust the platform system to receive it on its behalf
+* Entrust a third party to provide training
+* Entrust a third party to collect a fixed number of resumes for specific positions
+* Theentrusted platform pushes to the target candidate (DTTalent)
 
-**Exceeded the number of communication**
-**Penalties for posting false news**
+* Exceeded the number of communication
+* Penalties for posting false news
 
-**Create DAOs**
-**function to be developed**
-**Hold Token2 to purchase value-added services, such as course training**
+* Create DAOs
+* function to be developed
+* Hold Token to purchase value-added services, such as course training
 
 ### In-App System Incentives
 **Third Party Incentives:**
-**Help the project party release information**
-**Help talents publish information**
-**Introduce the project party to settle in**
-**Introduce talents to settle in**
-**Introduce the designated project party (interviewer) to settle in**
-**Introduce designated talents (candidates) to settle in**
-**Help complete job recommendations**
-**Help complete talent recommendation**
+* Help the project party release information
+* Help talents publish information
+* Introduce the project party to settle in
+* Introduce talents to settle in
+* Introduce the designated project party (interviewer) to settle in
+* Introduce designated talents (candidates) to settle in
+* Help complete job recommendations
+* Help complete talent recommendation
 
-**Project incentives:**
-**Successfully completed project party registration**
-**Job information upload successfully completed**
-**Successfully improved the project party information (including data confirmation on the chain)**
-**Successfully completed the project employee certification (HR and other positions)**
-**Successfully complete a certain number of interview invitations**
-**Successfully complete a certain number of talent resume screening**
-**Successfully complete a complete recruiting-to-onboarding process**
+**Project incentives:
+* successfully completed project party registration
+* Job information upload successfully completed
+* Successfully improved the project party information (including data confirmation on the chain)
+* Successfully completed the project employee certification (HR and other positions)
+* Successfully complete a certain number of interview invitations
+* Successfully complete a certain number of talent resume screening
+* Successfully complete a complete recruiting-to-onboarding process
 
 **Talent incentives:**
-**Individual registration successfully completed**
-**Successfully completed resume upload**
-**Successful completion of information (including data confirmation on the chain)**
-**Browse a certain number of job information**
-**Successfully complete a certain number of interview invitations**
-**Successfully complete a complete application-to-onboarding process**
+* Individual registration successfully completed
+* Successfully completed resume upload
+* Successful completion of information (including data confirmation on the chain)
+* Browse a certain number of job information
+* Successfully complete a certain number of interview invitations
+* Successfully complete a complete application-to-onboarding process
 
 **Create DAOs**
-**POW- the time and contract contribution of the platform to accept the task? The amount of DAO tasks completed?**
-**POD - DAO's development indicator, quantified and rewarded to DAO member tokens registered on the platform**
+* POW:the time and contract contribution of the platform to accept the task? The amount of DAO tasks completed?
+* POD:DAO's development indicator, quantified and rewarded to DAO member tokens registered on the platform
 
 # Expected data:
 ## 1. Expected income
