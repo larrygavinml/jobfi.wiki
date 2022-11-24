@@ -1,17 +1,22 @@
 # Background and Trends
-The digital native economic ecology based on Web3.0 has taken shape, and the demand for new talents and intellectual resources is increasing day by day, and the flow of talents and intelligence has become inevitable. Using Web3 technology to solve the problem of uneven distribution of Web3 talent and intelligence market is our top priority.
+The digital native economic ecology based on Web3.0 has taken shape. It is inevitable that the demand of new talents and intellectual resources is increasing day by day, and the flow of talents and intelligence. The 1s priority is that we need to solve the problem of uneven distribution of Web3 talent and intelligence market by Web3 technology.
 ## Current situation of the web3 talent and intelligence market
-Web3's investments are concentrated in cities such as Singapore, New York, and Dubai, while projects and talents are scattered in areas rich in IT talents such as China and India. This extreme unevenness in spatial distribution poses a global challenge for Web3 projects.
+Web3's investments are concentrated in cities such as Singapore, New York, and Dubai, while projects and talents are scattered in areas with millions of IT resources such as China and India. This extreme unevenness in spatial distribution poses a global challenge for Web3 projects.
 ## Changes in demand for web3 talent
-In the past, talents pursued stable and competitive salaries. They were employees, applicants, and Party B in the labor contract. Now, with the rise of Web3, talents are eager to join consensus projects and obtain tokens to earn profits from asset appreciation. They are creators and co-builders.
+In the past, people are seeking stable job and competitive salaries. They were employees, applicants, and Party B in the labor contract. Now, with the rise of Web3, talents are eager to join the projects with common understanding and obtain tokens to earn profits from asset appreciation. They are creators and co-builders.
 
 **In turn, changes in the marketplace for talent and intelligence are shaping Web3.**
 
 # Web3 has profoundly changed the talent and intelligence market
 
-Web3, developed on the basis of blockchain technology, has the characteristics that once the data is on the chain, it is difficult to tamper with and difficult to revoke, which greatly enhances the credibility of the data. The "trust machine" of the blockchain promotes the discovery of data commercial value by reducing the cost of trust. It is combined with other digital tools and technologies to gradually change the entire economic form. And this has undoubtedly changed the traditional talent and intelligence market. The proof of work ability, the status of collaborators, the mode of work collaboration, remuneration and incentives will all become different.
+Web3 has profoundly changed the talent and intelligence market
+Web3, it developed on the basis of blockchain technology. And the characteristics that it is difficult to tamper data on the chain and revoke , which greatly enhances the data credibility.
 
-## DID changes the way collaborators are authenticated
+The "trust machine" of the blockchain seek the data commercial value by cut the cost of trust, which boosted the data trust greatly. It is changing the entire economic formation step by step by combination with other digital tools 
+ 
+And this has undoubtedly changed the traditional talent and intelligence market. The work ability, the status of collaborators, the mode of work collaboration, remuneration and incentives will all become different.
+
+## DID changes the authentication of collaborators ID
 
 DID can realize on-chain relationship proof, proving that "I" is "I" while ensuring privacy. DID changes the definition of "identity" in the traditional sense. In the past, the government with a collective consensus endorsed the credit, provided the authenticity and reliability of the identity certificate, and human beings were able to derive a code of conduct applicable to society. DID strings together traceable behaviors on the chain, pointing to a unique identifier stored in the blockchain. Human preferences, property, experience, reputation, etc. enrich the identity and can communicate with any DApp.
 
@@ -95,10 +100,9 @@ DAO member voting mechanism can be introduced, and members vote to decide whethe
 5.2. Tools for managing DAOs
 ### 6. Communication
 6.1 Allow Organization and Professionals to communicate in the station
-6.1.1. If the position information comes from the Internet. Unifiedly send the information collected by the platform to the source of the news, and invite the person in charge to claim it. Even if there is no claim, the platform will send the resume to the contact information on its behalf. Candidates need not know.
-6.1.2. If DAO core members or interviewers have registered, published or claimed job information on the platform. Then you can communicate within the site (access to web3 communication tools).
-6.2 Allow DAO members to communicate with other tools at any time, such as Discord, Telegram
-
+6.1.1. If the position information comes from the Internet. It will notify the source of news that the information have been collected by our system. And will notify the person who responsible come to claim it. If there is no body claim, the platform will send the resume to the people contact information on its behalf. Candidates do not need to know. 
+6.1.2. If DAO core members or interviewers have registered, published or claimed job information on the platform. Then you can communicate on the platform (access to web3 communication tools).
+ 6.2 Allow DAO members to communicate with other tools at any time, such as Discord, Telegram
 # Economic system:
 
 ## Token
@@ -110,7 +114,7 @@ Annual inflation rate 5%
 
 ###Initial Total Distribution Ratio
 * **Teams and Foundations 30%**
-* **Investors (VC, ICO, crowdfunding, etc.) 40%**
+* **Investors (Seed Investment,VC, ICO, crowdfunding, etc.) 40%**
 * **System Incentives (as part of the web3 in-app System Consumption and Incentives policy) 30%**
 
 ###Newly issued token1 distribution ratio due to inflation 
@@ -135,17 +139,17 @@ Annual inflation rate 5%
 ### In-App System Consumption 
 * Modify resumes that exceed the quota
 * Submit resumes that exceed the quota
-* Entrust the platform system to deliver on your behalf
-* Entrust a third party to polish your resume
-* Commission a third party to recommend jobs
-* The entrusted platform pushes it to the interviewer (DTBoss)
+* Delegate the platform system to deliver on your behalf
+* Delegate a third party to make your resume perfect
+* Delegate a third party to recommend jobs
+* Delegate the platform pushes candidates information to the interviewer (DTBoss)
 
 * Post jobs that exceed quota
 * Browse the information of applicants who exceed the limit
-* Entrust the platform system to receive it on its behalf
-* Entrust a third party to provide training
-* Entrust a third party to collect a fixed number of resumes for specific positions
-* Theentrusted platform pushes to the target candidate (DTTalent)
+* Delegate the platform to receive information
+* Delegate a third party to provide training
+* Delegate a third party to collect a fixed number of resumes for specific positions
+* Delegate platform pushes job to the target candidate (DTTalent)
 
 * Exceeded the number of communication
 * Penalties for posting false news
@@ -200,7 +204,7 @@ Telegram followers from 0 to 200,000
 Paying users 100,000
 
 # RoadMap:
-## 1. Release the white paper
+## 1.Release the white paper
 "Change: Restructuring the Marketplace for Talent and Intelligence"
 ## 2. Fundraising
 * Issue Token for crowdfunding
@@ -212,7 +216,7 @@ Professionals are invited to register by invitation, and registration invitation
 ## 5. Issue NFT
 5.1. Customize NFT based on business model
 Some functions and value-added services need to purchase NFT or exchange with Token;
-## 6. Access to the metaverse virtual space
+## 6. Access to the Metaverse Virtual Space
 Solving the sense of presence in telecommuting
 Virtual career Avatar or use time limit, can be sold as a value-added service
 ## 7. Encourage the development of more DAOs
