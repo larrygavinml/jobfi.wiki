@@ -1,8 +1,8 @@
 # Background and Trends
-The digital native economic ecology based on Web3.0 has taken shape. It is inevitable that the demand of new talents and intellectual resources is increasing day by day, and the flow of talents and intelligence. The 1s priority is that we need to solve the problem of uneven distribution of Web3 talent and intelligence market by Web3 technology.
-## Current situation of the web3 talent and intelligence market
+The digital native economic ecology based on Web3.0 has taken shape. It is inevitable that the demand of Web3 HRs are increasing day by day, talent and intelligence markets is changing rapidly. The first priority is to use Web3 technology to solve the problem of uneven distribution of HRs in the Web3 recruitment market.
+## Current situation of the Web3 Recruitment markets
 Web3's investments are concentrated in cities such as Singapore, New York, and Dubai, while projects and talents are scattered in areas with millions of IT resources such as China and India. This extreme unevenness in spatial distribution poses a global challenge for Web3 projects.
-## Changes in demand for web3 talent
+## Changes in demand for Web3 talents
 In the past, people are seeking stable job and competitive salaries. They were employees, applicants, and Party B in the labor contract. Now, with the rise of Web3, talents are eager to join the projects with common understanding and obtain tokens to earn profits from asset appreciation. They are creators and co-builders.
 
 **In turn, changes in the marketplace for talent and intelligence are shaping Web3.**
@@ -12,7 +12,7 @@ In the past, people are seeking stable job and competitive salaries. They were e
 Web3 has profoundly changed the talent and intelligence market
 Web3, it developed on the basis of blockchain technology. And the characteristics that it is difficult to tamper data on the chain and revoke , which greatly enhances the data credibility.
 
-The "trust machine" of the blockchain seek the data commercial value by cut the cost of trust, which boosted the data trust greatly. It is changing the entire economic formation step by step by combination with other digital tools 
+The "Trust Machine" of the blockchain seek the data commercial value by cut the cost of trust, which boosted the data trust greatly. It is changing the entire economic formation step by step by combination with other digital tools 
  
 And this has undoubtedly changed the traditional talent and intelligence market. The work ability, the status of collaborators, the mode of work collaboration, remuneration and incentives will all become different.
 
